@@ -6,7 +6,7 @@
 <text x="40" y="44" font-size="18" font-weight="600" fill="#fff">Client website performance score</text>
 <rect x="40" y="64" width="820" height="26" rx="8" fill="#0d335f"/>
 <rect class="b" x="40" y="64" width="812" height="26" rx="8" fill="#17809a"/>
-<path d="M409 58V96" stroke="#fff" stroke-width="2"/>
-<text x="409" y="122" text-anchor="middle" font-size="18" fill="#a9c6e3">Before: 45</text>
+<path d="M409 58V96" stroke="#ffb454" stroke-width="3"/>
+<text x="409" y="122" text-anchor="middle" font-size="18" fill="#ffb454">Before: 45</text>
 <text class="v" x="860" y="122" text-anchor="end" font-size="18" font-weight="700" fill="#8fe3ef">After: 99–100</text>
 </svg>
